@@ -6,6 +6,7 @@ module branch_resolve(
 );
 
     always_comb begin
+        branch_taken = 1'b0;
         case (funct3)
             3'h0: branch_taken = (rs1 == rs2); // beq
             3'h1: branch_taken = (rs1 != rs2); // bne
